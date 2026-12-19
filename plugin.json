@@ -1,0 +1,19 @@
+{
+  "name": "Ensemble 16",
+  "manufacturer": "Tronje",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "T0hj",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "supportsMPE": true,
+  "file32": "VST/ensemble-16-arm32.so",
+  "file64": "VST/ensemble-16-arm64.so",
+  "description": "Ensemble 16: 16-oscillator additive, phase-distortion, wavefolding and cross-FM synth based on the open-source 4ms Ensemble Oscillator (BSD 2-Clause), with MPE.",
+  "author": "Tronje",
+  "url": "",
+  "license": "MIT"
+}

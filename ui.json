@@ -1,0 +1,115 @@
+{
+  "kit": { "theme": "amber", "accent": "ffebb844" },
+  "qlinkGroups": "columns",
+  "style": {
+    "background": "ffecece7",
+    "text": "ff121316",
+    "muted": "ff484b54",
+    "accent": "ffc98a00"
+  },
+  "pages": [
+    {
+      "name": "ENOSC",
+      "background": "page_enosc.png",
+      "controls": [
+        { "param": "Pitch",      "widget": "knob",   "polarity": "bipolar" },
+        { "param": "Spread",     "widget": "knob" },
+        { "param": "Twist",      "widget": "knob" },
+        { "param": "Cross FM",   "widget": "knob" },
+
+        { "param": "Root",       "widget": "knob",   "polarity": "bipolar" },
+        { "param": "Balance",    "widget": "knob",   "polarity": "bipolar" },
+        { "param": "Warp",       "widget": "knob" },
+        { "param": "Volume",     "widget": "fader" },
+
+        { "param": "Scale",      "widget": "knob",   "overlay": "menu" },
+        { "param": "Detune",     "widget": "knob" },
+        { "param": "Twist Mode", "widget": "switch" },
+        { "param": "FM Mode",    "widget": "switch" },
+
+        { "param": "Bank",       "widget": "switch" },
+        { "param": "Freeze",     "widget": "switch" },
+        { "param": "Warp Mode",  "widget": "switch" },
+        { "param": "Drone",      "widget": "switch" }
+      ]
+    },
+    {
+      "name": "SHIFT",
+      "background": "page_shift.png",
+      "art": [
+        { "image": "oscs_strip.png", "x": 983, "y": 45, "w": 278, "h": 408, "param": "# Oscs", "frames": 16 }
+      ],
+      "controls": [
+        { "param": "# Oscs",       "widget": "knob" },
+        { "param": "Freeze Mode",  "widget": "switch" },
+        { "param": "Voices",       "widget": "switch" },
+        "empty",
+
+        { "param": "Stereo Mode",  "widget": "switch" },
+        { "param": "Fine Tune",    "widget": "knob",   "polarity": "bipolar" },
+        { "param": "Glide",        "widget": "knob" },
+        "empty",
+
+        { "param": "Crossfade",    "widget": "knob" },
+        { "param": "Octave",       "widget": "knob",   "polarity": "bipolar" },
+        { "param": "Vel>Amp",      "widget": "knob" },
+        "empty",
+
+        { "param": "Root Track",   "widget": "switch" },
+        { "param": "Out Drive",    "widget": "knob" },
+        { "param": "Vel>Warp",     "widget": "knob" },
+        "empty"
+      ]
+    },
+    {
+      "name": "ENV",
+      "background": "page_env.png",
+      "controls": [
+        { "param": "Amp Attack",  "widget": "fader" },
+        { "param": "Mod Attack",  "widget": "fader" },
+        { "param": "Env>Spread",  "widget": "knob", "polarity": "bipolar" },
+        { "param": "LP Cutoff",   "widget": "knob" },
+
+        { "param": "Amp Decay",   "widget": "fader" },
+        { "param": "Mod Decay",   "widget": "fader" },
+        { "param": "Env>Twist",   "widget": "knob", "polarity": "bipolar" },
+        { "param": "LP Reso",     "widget": "knob" },
+
+        { "param": "Amp Sustain", "widget": "fader" },
+        { "param": "Mod Sustain", "widget": "fader" },
+        { "param": "Env>Warp",    "widget": "knob", "polarity": "bipolar" },
+        { "param": "Env>Cutoff",  "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Amp Release", "widget": "fader" },
+        { "param": "Mod Release", "widget": "fader" },
+        { "param": "Env>FM",      "widget": "knob", "polarity": "bipolar" },
+        { "param": "HP Cut",      "widget": "knob" }
+      ]
+    },
+    {
+      "name": "MOD",
+      "background": "page_mod.png",
+      "controls": [
+        { "param": "LFO1 Rate",   "widget": "knob" },
+        { "param": "LFO1 Dest",   "widget": "knob",   "overlay": "menu" },
+        { "param": "LFO2 Rate",   "widget": "knob" },
+        { "param": "LFO2 Dest",   "widget": "knob",   "overlay": "menu" },
+
+        { "param": "LFO1 Div",    "widget": "knob",   "overlay": "menu" },
+        { "param": "LFO1 Depth",  "widget": "knob",   "polarity": "bipolar" },
+        { "param": "LFO2 Div",    "widget": "knob",   "overlay": "menu" },
+        { "param": "LFO2 Depth",  "widget": "knob",   "polarity": "bipolar" },
+
+        { "param": "LFO1 Shape",  "widget": "switch" },
+        { "param": "LFO1 Retrig", "widget": "switch" },
+        { "param": "LFO2 Shape",  "widget": "switch" },
+        { "param": "LFO2 Retrig", "widget": "switch" },
+
+        { "param": "LFO1 Sync",   "widget": "switch" },
+        { "param": "LFO1 Fade",   "widget": "knob" },
+        { "param": "LFO2 Sync",   "widget": "switch" },
+        { "param": "LFO2 Fade",   "widget": "knob" }
+      ]
+    }
+  ]
+}
