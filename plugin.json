@@ -14,6 +14,6 @@
   "file64": "VST/ensemble-16-arm64.so",
   "description": "Ensemble 16: 16-oscillator additive, phase-distortion, wavefolding and cross-FM synth based on the open-source 4ms Ensemble Oscillator (BSD 2-Clause), with MPE.",
   "author": "Tronje",
-  "url": "",
+  "url": "https://github.com/hagenkaiser/ensemble-16-mpc",
   "license": "MIT"
 }
