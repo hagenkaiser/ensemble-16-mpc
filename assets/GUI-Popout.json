@@ -5681,7 +5681,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -5800,7 +5800,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -5919,7 +5919,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -6038,7 +6038,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -6181,7 +6181,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -6300,7 +6300,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -6419,7 +6419,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }
@@ -6538,7 +6538,7 @@
           "sliderStyle": "Vertical",
           "sensitivityScale": 1,
           "filmStrip": "fader_v_uni_48x200.png",
-          "numFrames": 127,
+          "numFrames": 64,
           "showsTooltip": false,
           "handleName": "Data"
          }

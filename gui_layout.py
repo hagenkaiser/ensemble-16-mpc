@@ -10,6 +10,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "tools"))
 from gui_builder import Layout  # noqa: E402
+import make_ui_kit as kit  # noqa: E402
 
 PARAMS = os.path.join(HERE, "build", "params.json")
 ACCENT = "ffebb844"  # 4ms warm amber-gold
@@ -19,7 +20,16 @@ RULE = "ff323642"
 TEXT = "fff4f4f0"
 DIM = "ffa3a8b5"
 
+# Keep vertical fader filmstrip height under 16384 px (64 * 200 = 12800 px) for Open MPC catalog compliance.
+FADER_V_FRAMES = 64
+kit.write_png(
+    os.path.join(HERE, "assets", "fader_v_uni_48x200.png"),
+    48,
+    kit.render_fader(200, 48, FADER_V_FRAMES, kit.make_theme("mpc-red", accent=ACCENT), False, True),
+)
+
 L = Layout(PARAMS, accent=ACCENT, text=TEXT, dim=DIM, background=BG, panel=PANEL, rule=RULE)
+L.add_strip("fader_v_uni", "fader_v_uni_48x200.png", 48, 200, frames=FADER_V_FRAMES)
 W, H = 2240, 1080  # 1120 x 540 on screen at 0.5 scale
 M, G = 32, 24
 C = L.PANEL_TOP
@@ -159,6 +169,7 @@ L.save(os.path.join(HERE, "assets", "GUI-Popout.json"), "Ensemble 16", root, W, 
 
 # ---- Program Edit panel (GUI-ProgramEdit.json): 1728 x 718 (864 x 359 on screen) ----
 P = Layout(PARAMS, accent=ACCENT, text=TEXT, dim=DIM, background=BG, panel=PANEL, rule=RULE)
+P.add_strip("fader_v_uni", "fader_v_uni_48x200.png", 48, 200, frames=FADER_V_FRAMES)
 pe = []
 pe += P.panel(16, 16, 680, 686, "ENOSC")
 pe += P.group(
